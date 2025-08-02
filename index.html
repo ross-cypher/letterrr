@@ -15,7 +15,9 @@
         .letter-container {
             background-color: #f8bbd0;
             width: 60%;
+            justify-content: center;
             max-width: 600px;
+            max-height: fit-content;
             margin: 40px auto; /* This centers horizontally */
             border-radius: 15px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
@@ -26,10 +28,10 @@
         }
 
         .letter-header {
-            font-size: 24px;
+            font-size: 25px;
             font-weight: bold;
             color: #880e4f; 
-            margin-bottom: 20px;
+            margin-bottom: 15px;
             text-align: center;
             transition: color 0.3s;
         }
@@ -91,7 +93,6 @@
     </style>
 </head>
 <body>
-    <button id="scrollBtn" class="scroll-btn" onclick="scrollToTop()">↑</button>
     <div class="letter-container">
         <div class="letter-header">
             Mein Fraulein,
